@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 
 
 
 
+=======
+>>>>>>> a8802a4 (readme)
 <!-- ========================= -->
 <!--          HEADER           -->
 <!-- ========================= -->
@@ -106,16 +109,6 @@ A lightweight drag-and-drop website builder built using React.
 - Model Context Protocol (MCP)
 
 ---
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rk-raman&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rk-raman&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
 
 <p align="center">
 
