@@ -1,14 +1,3 @@
-<<<<<<< HEAD
-
-
-
-
-=======
->>>>>>> a8802a4 (readme)
-<!-- ========================= -->
-<!--          HEADER           -->
-<!-- ========================= -->
-
 <h1 align="center">
 Hi 👋, I'm Radharaman Kar
 </h1>
@@ -100,33 +89,13 @@ A lightweight drag-and-drop website builder built using React.
 
 # 🌱 Currently Learning
 
-- AWS Certified Developer – Associate
+- AWS
 - Kubernetes
 - Microservices
 - CI/CD
 - Distributed Systems
 - AI Agents
 - Model Context Protocol (MCP)
-
----
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=rk-raman&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rk-raman&theme=tokyonight&no-frame=true&row=1&column=7"/>
-
-</p>
-
----
 
 # 🎯 2026 Goals
 
