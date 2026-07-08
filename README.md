@@ -47,12 +47,27 @@ Currently focused on: ☁️ AWS • 🏗️ System Design • ⚡ Microservices
 
 ## 💼 Featured Projects
 
-| Project                   | Description                                          |
-| ------------------------- | ---------------------------------------------------- |
-| 🛒 **ShopStream**         | Modern e-commerce app built with React and Node.js   |
-| 💬 **WhatsApp Web Clone** | Real-time messaging app inspired by WhatsApp Web     |
-| 📋 **Jira Clone**         | Task management platform with boards & drag-and-drop |
-| 🎨 **WebFlow Lite**       | Lightweight drag-and-drop website builder in React   |
+### 🚀 [Return Prime](https://www.returnprime.com/)
+
+Shopify returns & exchanges platform helping eCommerce brands turn returns into revenue through automated workflows, smart exchanges, and store credits.
+
+`React` `Next.js` `Node.js` `TypeScript` `AWS`
+
+- 📦 Automated Returns & Exchanges
+- 💳 Store Credit & Refund Management
+- 🔗 100+ Integrations
+
+<br>
+
+### 🔄 [Recurpay](https://www.recurpay.com/)
+
+Subscription management platform for Shopify enabling merchants to grow recurring revenue with flexible plans, self-service portals, and smart dunning.
+
+`React` `Next.js` `Node.js` `TypeScript` `AWS`
+
+- 🔁 Subscription & Recurring Payments
+- 👤 Customer Self-Service Portal
+- 🚀 Smart Dunning & Revenue Recovery
 
 ---
 
