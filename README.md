@@ -1,10 +1,6 @@
-<!-- ========================= -->
-<!--       PROFILE VIEWS       -->
-<!-- ========================= -->
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rk-raman&label=Profile%20Views&color=6C63FF&style=for-the-badge" />
-</p>
+
+
 
 <!-- ========================= -->
 <!--          HEADER           -->
