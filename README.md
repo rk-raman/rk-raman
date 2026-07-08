@@ -1,158 +1,66 @@
-<h1 align="center">
-Hi 👋, I'm Radharaman Kar
-</h1>
+<h1 align="center">Hi 👋, I'm Radharaman Kar</h1>
 
-<h3 align="center">
-Software Engineer • React • Next.js • Node.js • AWS
-</h3>
+<h3 align="center">Software Engineer • React • Next.js • Node.js • AWS</h3>
+
+<p align="center">Building scalable web apps • Learning cloud architecture • Exploring AI</p>
 
 <p align="center">
-
-Building scalable web applications • Learning cloud architecture • Exploring AI
-
+<a href="https://github.com/rk-raman" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/k-radharaman/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://www.instagram.com/ramann_rk/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer with 6+ years of experience** building modern web applications.
+Software Engineer with **6+ years of experience** building fast, scalable, user-friendly web applications with **React**, **Next.js**, **Node.js**, and **AWS**.
 
-My expertise lies in creating fast, scalable, and user-friendly applications using **React**, **Next.js**, **Node.js**, and **AWS**.
-
-I'm passionate about writing clean code, solving complex engineering problems, and continuously learning new technologies.
-
-Currently I'm focusing on:
-
-- ☁️ AWS
-- 🚀 Backend Development
-- 🏗️ System Design
-- ⚡ Microservices
-- 🐳 Docker & Kubernetes
-- 🤖 AI & MCP (Model Context Protocol)
+Currently focused on: ☁️ AWS • 🏗️ System Design • ⚡ Microservices • 🐳 Docker & Kubernetes • 🤖 AI & MCP
 
 ---
 
-# 🚀 Tech Stack
+## 🚀 Tech Stack
 
-### Frontend
+**Frontend**
 
-<p>
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,tailwind,sass,vite" /></p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,tailwind,sass,vite" />
+**Backend**
 
-</p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" /></p>
 
-### Backend
+**Cloud & DevOps**
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" />
-
-</p>
-
-### Cloud & DevOps
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,postman" />
-
-</p>
+<p><img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,postman" /></p>
 
 ---
 
-# 💼 Featured Projects
+## 💼 Featured Projects
 
-### 🛒 ShopStream
-
-Modern e-commerce application built with React and Node.js.
-
----
-
-### 💬 WhatsApp Web Clone
-
-A real-time messaging application inspired by WhatsApp Web.
+| Project                   | Description                                          |
+| ------------------------- | ---------------------------------------------------- |
+| 🛒 **ShopStream**         | Modern e-commerce app built with React and Node.js   |
+| 💬 **WhatsApp Web Clone** | Real-time messaging app inspired by WhatsApp Web     |
+| 📋 **Jira Clone**         | Task management platform with boards & drag-and-drop |
+| 🎨 **WebFlow Lite**       | Lightweight drag-and-drop website builder in React   |
 
 ---
 
-### 📋 Jira Clone
+## 🎯 2026 Goals
 
-Task management platform with boards, drag & drop, and team collaboration.
-
----
-
-### 🎨 WebFlow Lite
-
-A lightweight drag-and-drop website builder built using React.
+- ✅ AWS Certified Cloud Practitioner
+- 🎯 AWS Certified Developer – Associate
+- 🎯 Learn Kubernetes & Master System Design
+- 🎯 Build scalable SaaS products
+- 🎯 Contribute to Open Source
 
 ---
 
-# 🌱 Currently Learning
-
-- AWS
-- Kubernetes
-- Microservices
-- CI/CD
-- Distributed Systems
-- AI Agents
-- Model Context Protocol (MCP)
-
-# 🎯 2026 Goals
-
-✅ AWS Certified Cloud Practitioner
-
-🎯 AWS Certified Developer – Associate
-
-🎯 Learn Kubernetes
-
-🎯 Master System Design
-
-🎯 Build scalable SaaS products
-
-🎯 Contribute to Open Source
-
----
-
-# 📚 What I'm Working On
-
-- ⚛️ Modern React Architectures
-- ☁️ AWS Cloud Projects
-- 🚀 Backend APIs with Node.js
-- 🤖 AI-powered Applications
-- 📦 Full Stack SaaS Projects
-
----
-
-# 🤝 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/rk-raman" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/k-radharaman/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://www.instagram.com/ramann_rk/" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
-
-</p>
-
----
-
-# ⚡ Fun Fact
-
-I enjoy building side projects, learning new AWS services, and exploring how large-scale systems work under the hood.
-
----
-
-<p align="center">
-
-### Thanks for visiting! 🚀
-
-_"Code. Learn. Build. Repeat."_
-
-</p>
+<p align="center"><i>"Code. Learn. Build. Repeat."</i> 🚀</p>
