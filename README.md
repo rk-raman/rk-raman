@@ -5,6 +5,9 @@
 <p align="center">Building scalable web apps • Learning cloud architecture • Exploring AI</p>
 
 <p align="center">
+<a href="mailto:radharaman2220@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 <a href="https://github.com/rk-raman" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
